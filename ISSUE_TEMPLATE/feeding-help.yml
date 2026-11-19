@@ -1,0 +1,54 @@
+name: Help with feeding
+description: Your station is set up but nothing arrives, or a step does not work.
+labels: ["feeding"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please read the troubleshooting notes in feed-gangway-ais first.
+        Never post your port, your HTTPS feed address, your station page address or a key here. Write `<your-port>` in its place.
+  - type: dropdown
+    id: program
+    attributes:
+      label: Program
+      options:
+        - AIS-catcher
+        - AIS Dispatcher
+        - docker-shipfeeder
+        - OpenCPN
+        - kplex
+        - rtl-ais
+        - dAISy
+        - Signal K
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Program version and operating system
+      placeholder: AIS-catcher v0.70 on Raspberry Pi OS
+  - type: dropdown
+    id: door
+    attributes:
+      label: How you send
+      options:
+        - UDP
+        - HTTPS
+    validations:
+      required: true
+  - type: textarea
+    id: config
+    attributes:
+      label: The output lines you added
+      description: With your host, port and key replaced by placeholders.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens
+      description: What the feed page or your station page shows. What your program prints.
+    validations:
+      required: true
