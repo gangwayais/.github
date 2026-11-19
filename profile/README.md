@@ -4,7 +4,7 @@
 
 <p align="center">
   Live vessel positions, port calls and waiting times at anchor.<br>
-  Built and run by <a href="https://mottomarine.com">Motto Marine International</a>, a marine survey and consultancy company in France.
+  Built and run by Motto Marine International, France.
 </p>
 
 <p align="center">
