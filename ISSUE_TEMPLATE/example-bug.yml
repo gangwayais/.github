@@ -1,0 +1,35 @@
+name: Problem with a code example
+description: An example in gangway-ais-api-examples does not work as described.
+labels: ["examples"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Never post your API key. Write `gw_live_...` in its place.
+  - type: input
+    id: file
+    attributes:
+      label: Example file
+      placeholder: python/search_vessels.py
+    validations:
+      required: true
+  - type: input
+    id: runtime
+    attributes:
+      label: Runtime and version
+      placeholder: Python 3.12, Node 22, curl 8.7
+  - type: textarea
+    id: command
+    attributes:
+      label: Command you ran
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: What it printed
+      description: The HTTP status and the error body help most.
+      render: text
+    validations:
+      required: true

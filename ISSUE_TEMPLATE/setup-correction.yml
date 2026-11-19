@@ -1,0 +1,22 @@
+name: Setup correction or new program
+description: A step has changed, or you have a working setup for a program we do not cover.
+labels: ["docs"]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Page or file
+      placeholder: README.md, section AIS-catcher
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What should change
+      description: With placeholders for host, port and key.
+    validations:
+      required: true
+  - type: input
+    id: tested
+    attributes:
+      label: Program version you tested with

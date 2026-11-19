@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Set up a station
+    url: https://gangwayais.com/stations/feed-us/
+    about: Start here. The page gives your station its own address and a private station page.
+  - name: Data API and MCP documentation
+    url: https://gangwayais.com/docs/
+    about: The full reference for the endpoints and tools.
+  - name: Your station, account or key
+    url: https://github.com/gangwayais/.github/blob/main/SUPPORT.md
+    about: Write to desk@gangwayais.com privately. Never post a port, feed address, station page address or key in public.
+  - name: A security problem
+    url: https://github.com/gangwayais/.github/blob/main/SECURITY.md
+    about: Please report it privately by email.
