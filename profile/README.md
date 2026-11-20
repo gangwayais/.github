@@ -22,7 +22,7 @@ Gangway AIS is a vessel tracking service. It turns live AIS reports into answers
 
 ### Run an AIS station?
 
-Your receiver can send what it hears to Gangway AIS as one more output. Nothing changes for the other networks you feed. Start on **[gangwayais.com/stations/feed-us/](https://gangwayais.com/stations/feed-us/)**. It gives your station its own address and a private station page.
+Your receiver can send what it hears to Gangway AIS as one more output. Nothing changes for the other networks you feed. Start on **[gangwayais.com/stations/feed-us/](https://gangwayais.com/stations/feed-us/)**. It gives your station its own address, a private station page, a station plan and a station data key of your own, with the vessels your station hears and the traffic around it.
 
 Example configurations and troubleshooting are in **[feed-gangway-ais](https://github.com/gangwayais/feed-gangway-ais)**.
 
