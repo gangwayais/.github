@@ -22,4 +22,4 @@ We answer reports as soon as we can and tell you when the fix is in place.
 
 ## A key that leaked
 
-If your API key was published by mistake, replace it in [your account](https://gangwayais.com/account/). The old key stops working at once. If your station's port or HTTPS feed address leaked, write to us and we will give your station new ones.
+If your API key was published by mistake, replace it in [your account](https://gangwayais.com/account/). The old key stops working at once. If your station data key was published, make a new one on your private station page and the old one stops working at once. If your station's port or HTTPS feed address leaked, write to us and we will give your station new ones.
